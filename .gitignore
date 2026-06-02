@@ -1,0 +1,30 @@
+# ===== Python / Server =====
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# SQLite database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Uploaded / temp files
+uploads/
+temp/
+
+# ===== Android / Kotlin (for later) =====
+.gradle/
+build/
+*.apk
+*.aab
+local.properties
+.idea/
+captures/
+.cxx/
+
+# ===== Editor / OS junk =====
+.vscode/
+.DS_Store
+Thumbs.db
